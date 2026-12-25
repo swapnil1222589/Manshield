@@ -9,6 +9,6 @@ ManShield is a zero-backend, local-first personal safety toolkit:
 - **Passphrase handling:** Raw passphrases and derived keys are never written to `localStorage`, `sessionStorage`, cookies, or `IndexedDB`.
 - **Integrity:** Encrypted backups include a `SHA-256` integrity checksum verified prior to decryption.
 
-## Reporting a Vulnerability
+## Reporting a Vulnerability 
 
 If you discover a security or privacy issue, please do not disclose it publicly in an issue until maintainers have reviewed and patched it. Contact the maintainers privately with reproduction details, affected files, and impact. 
