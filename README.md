@@ -15,7 +15,7 @@ An open-source, privacy-first personal safety toolkit designed initially for Ind
 [![Zero Cloud Storage](https://img.shields.io/badge/Storage-100%25_Local_Encrypted-14B8A6.svg)](#privacy--encryption-architecture)
 
 </div>
-
+ 
 ---
 
 ## Overview
