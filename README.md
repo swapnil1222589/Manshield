@@ -24,7 +24,7 @@ An open-source, privacy-first personal safety toolkit designed initially for Ind
 
 Rather than relying on accounts or cloud uploads, ManShield runs as a calm, **macOS-inspired desktop & mobile Progressive Web App (PWA)** where sensitive personal records are encrypted directly in the browser before touching local storage.
 
-### Design Principles
+### Design Principles 
 
 - **Zero accounts, zero cloud uploads, zero telemetry:** No user profiles, trackers, or external font/API calls.
 - **macOS-inspired calm workspace:** Translucent glass panels, collapsible floating sidebar, slim top menu bar (`Dashboard`, `File`, `View`, `Help`), light & dark themes, and subtle Framer Motion transitions respecting `prefers-reduced-motion`.
