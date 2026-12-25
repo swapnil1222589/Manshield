@@ -11,4 +11,4 @@ ManShield is a zero-backend, local-first personal safety toolkit:
 
 ## Reporting a Vulnerability
 
-If you discover a security or privacy issue, please do not disclose it publicly in an issue until maintainers have reviewed and patched it. Contact the maintainers privately with reproduction details, affected files, and impact.
+If you discover a security or privacy issue, please do not disclose it publicly in an issue until maintainers have reviewed and patched it. Contact the maintainers privately with reproduction details, affected files, and impact. 
