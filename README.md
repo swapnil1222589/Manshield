@@ -16,7 +16,7 @@ An open-source, privacy-first personal safety toolkit designed initially for Ind
 
 </div>
  
----
+----
 
 ## Overview
 
