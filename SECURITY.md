@@ -1,6 +1,6 @@
 # Security Policy
 
-## Privacy & Cryptographic Guarantees
+## Privacy & Cryptographic Guarantees 
 
 ManShield is a zero-backend, local-first personal safety toolkit:
 
