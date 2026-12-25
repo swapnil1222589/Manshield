@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> 
 
 <img src="public/icon.svg" alt="ManShield Logo" width="84" height="84" />
 
