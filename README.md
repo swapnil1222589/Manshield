@@ -20,7 +20,7 @@ An open-source, privacy-first personal safety toolkit designed initially for Ind
 
 ## Overview 
 
-**ManShield** supports individuals experiencing harassment, cyber blackmail, stalking, threats, intimidation, domestic abuse, or personal safety crises.
+**ManShield** supports individuals experiencing harassment, cyber blackmail, stalking, threats, intimidation, domestic abuse, or personal safety crises. 
 
 Rather than relying on accounts or cloud uploads, ManShield runs as a calm, **macOS-inspired desktop & mobile Progressive Web App (PWA)** where sensitive personal records are encrypted directly in the browser before touching local storage.
 
