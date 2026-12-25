@@ -1,7 +1,7 @@
 # Security Policy
 
 ## Privacy & Cryptographic Guarantees 
- 
+  
 ManShield is a zero-backend, local-first personal safety toolkit:
  
 - **No accounts & no cloud storage:** Incident Journal entries and My Safety Plan data remain inside the user's browser IndexedDB.
