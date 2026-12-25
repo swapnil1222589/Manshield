@@ -10,7 +10,7 @@ An open-source, privacy-first personal safety toolkit designed initially for Ind
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563EB.svg)](./LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-16.5-172033?logo=next.js)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3B82F6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3B82F6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/) 
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-14B8A6?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Zero Cloud Storage](https://img.shields.io/badge/Storage-100%25_Local_Encrypted-14B8A6.svg)](#privacy--encryption-architecture)
 
