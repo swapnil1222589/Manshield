@@ -55,7 +55,7 @@ Rather than relying on accounts or cloud uploads, ManShield runs as a calm, **ma
 
 ---
 
-## Core Features
+## Core Features 
 
 | Module | What It Provides |
 | :--- | :--- |
