@@ -3,7 +3,7 @@
 <img src="public/icon.svg" alt="ManShield Logo" width="84" height="84" /> 
   
 # ManShield 
-
+ 
 **Your safety. Your privacy. Your control.** 
 
 An open-source, privacy-first personal safety toolkit designed initially for India (with verified Pune, Maharashtra & national resources) and architected for global expansion.
