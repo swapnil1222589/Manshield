@@ -14,7 +14,7 @@ import { GlassCard } from "@/components/ui/GlassCard";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 
 export default function AboutPage() {
-  return (
+  return ( 
     <div className="space-y-6">
       <GlassCard strong className="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-5">
         <BrandLogo size={56} />
