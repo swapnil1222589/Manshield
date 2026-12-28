@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { ManShieldProvider } from "@/context/ManShieldContext";
 import { clearAllLocalData } from "@/lib/db";
-import HomePage from "@/app/page";
+import HomePage from "@/app/page"; 
 import SafetyCenterPage from "@/app/safety/page";
 import LegalGuidesPage from "@/app/guides/page";
 import SupportDirectoryPage from "@/app/directory/page";
