@@ -25,7 +25,7 @@ describe("ManShield core screens", () => {
   it("renders Home Dashboard with welcome copy, 112/14416 emergency links, and honest empty activity", async () => {
     renderWithProvider(<HomePage />);
 
-    expect(
+    expect( 
       screen.getByRole("heading", { name: /Your safety matters\./i })
     ).toBeInTheDocument();
     expect(
