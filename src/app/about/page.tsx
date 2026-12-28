@@ -10,7 +10,7 @@ import {
   Scale,
   ShieldCheck,
 } from "lucide-react";
-import { GlassCard } from "@/components/ui/GlassCard";
+import { GlassCard } from "@/components/ui/GlassCard"; 
 import { BrandLogo } from "@/components/ui/BrandLogo";
 
 export default function AboutPage() {
