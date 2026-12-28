@@ -5,7 +5,7 @@ import Link from "next/link";
 import {
   Code2,
   Globe,
-  HeartHandshake,
+  HeartHandshake, 
   Lock, 
   Scale,
   ShieldCheck,
