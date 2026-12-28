@@ -42,7 +42,7 @@ export default function AboutPage() {
           <p className="text-xs text-[#64748B] dark:text-slate-300 leading-relaxed">
             ManShield helps individuals experiencing harassment, cyber blackmail, stalking, threats, domestic abuse, or personal safety crises access verified support, plain-language legal awareness, and private on-device documentation.
           </p>
-          <p className="text-xs text-[#64748B] dark:text-slate-300 leading-relaxed">
+          <p className="text-xs text-[#64748B] dark:text-slate-300 leading-relaxed"> 
             Initially designed for Pune, Maharashtra and India-wide helplines, with modular architecture prepared for future regional and global expansion.
           </p>
         </GlassCard>
