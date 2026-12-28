@@ -31,7 +31,7 @@ Rather than relying on accounts or cloud uploads, ManShield runs as a calm, **ma
 - **No fabricated data:** Only verified public helplines/organisations, accurate statutory notes, and user-authorised local activity logs.
 - **Calm emergency access:** Verified emergency links (`112`, `14416`, `1930`) never auto-dial and exclude distracting animations.
 
----
+----
 
 ## Screenshots
 
