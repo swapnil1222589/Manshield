@@ -82,7 +82,7 @@ In-Memory CryptoKey (non-extractable AES-256-GCM)
         ├──▶ Encrypts Incident Journal & Attachments ──▶ IndexedDB (manshield_vault_db)
         ├──▶ Encrypts My Safety Plan                 ──▶ IndexedDB (manshield_vault_db)
         └──▶ Auto-Lock / Manual Lock                 ──▶ Clears CryptoKey & decrypted state from RAM
-```
+````
 
 - **Key Derivation & Cipher:** `PBKDF2` (`SHA-256`, `310,000` iterations, random 16-byte salt) derives a non-extractable `AES-GCM` (`256-bit`) `CryptoKey` via the browser Web Crypto API.
 - **Passphrase Verification:** Uses an encrypted verification canary (`verifier`) in `vault_meta`; neither the raw passphrase nor key material is stored in `localStorage`, `sessionStorage`, cookies, or `IndexedDB`.
