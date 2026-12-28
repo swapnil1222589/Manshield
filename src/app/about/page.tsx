@@ -6,7 +6,7 @@ import {
   Code2,
   Globe,
   HeartHandshake,
-  Lock,
+  Lock, 
   Scale,
   ShieldCheck,
 } from "lucide-react";
