@@ -37,7 +37,7 @@ describe("ManShield IndexedDB storage layer", () => {
       id: "rec-1",
       updatedAt: "2026-12-24T04:05:00.000Z",
       payload: { iv: "aXY=", ciphertext: "ZW5jcnlwdGVk" },
-    });
+    }); 
 
     const meta = await getVaultMeta();
     expect(meta?.version).toBe(1);
