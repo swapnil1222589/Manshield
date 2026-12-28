@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { GlassCard } from "@/components/ui/GlassCard"; 
 import { BrandLogo } from "@/components/ui/BrandLogo";
-
+ 
 export default function AboutPage() {
   return ( 
     <div className="space-y-6">
