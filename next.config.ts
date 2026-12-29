@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
     },
   },
   async headers() {
-    return [
+    return [ 
       {
         source: "/(.*)",
         headers: [
