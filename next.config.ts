@@ -17,7 +17,7 @@ const nextConfig: NextConfig = {
         source: "/(.*)", 
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "X-Frame-Options", value: "DENY" },
+          { key: "X-Frame-Options", value: "DENY" }, 
           {
             key: "Referrer-Policy",
             value: "strict-origin-when-cross-origin",
