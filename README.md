@@ -14,7 +14,7 @@ An open-source, privacy-first personal safety toolkit designed initially for Ind
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-14B8A6?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Zero Cloud Storage](https://img.shields.io/badge/Storage-100%25_Local_Encrypted-14B8A6.svg)](#privacy--encryption-architecture)
 
-</div>
+</div> 
  
 ----
 
