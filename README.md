@@ -27,7 +27,7 @@ Rather than relying on accounts or cloud uploads, ManShield runs as a calm, **ma
 ### Design Principles 
 
 - **Zero accounts, zero cloud uploads, zero telemetry:** No user profiles, trackers, or external font/API calls. 
-- **macOS-inspired calm workspace:** Translucent glass panels, collapsible floating sidebar, slim top menu bar (`Dashboard`, `File`, `View`, `Help`), light & dark themes, and subtle Framer Motion transitions respecting `prefers-reduced-motion`.
+- **macOS-inspired calm workspace:** Translucent glass panels, collapsible floating sidebar, slim top menu bar (`Dashboard`, `File`, `View`, `Help`), light & dark themes, and subtle Framer Motion transitions respecting `prefers-reduced-motion`. 
 - **No fabricated data:** Only verified public helplines/organisations, accurate statutory notes, and user-authorised local activity logs.
 - **Calm emergency access:** Verified emergency links (`112`, `14416`, `1930`) never auto-dial and exclude distracting animations.
 
