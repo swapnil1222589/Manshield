@@ -37,7 +37,7 @@ Rather than relying on accounts or cloud uploads, ManShield runs as a calm, **ma
 
 ### Home Dashboard (Light & Dark Mode)
 
-| Light Mode | Dark Mode |
+| Light Mode | Dark Mode | 
 | :---: | :---: |
 | ![ManShield Dashboard Light Mode](docs/screenshots/dashboard-light.png) | ![ManShield Dashboard Dark Mode](docs/screenshots/dashboard-dark.png) |
  
